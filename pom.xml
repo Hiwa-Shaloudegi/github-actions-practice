@@ -28,6 +28,10 @@
     </scm>
     <properties>
         <java.version>21</java.version>
+
+        <sonar.organization>hiwa-shaloudegi</sonar.organization>
+        <sonar.projectKey>Hiwa-Shaloudegi_github-actions-practice</sonar.projectKey>
+
     </properties>
     <dependencies>
         <dependency>
@@ -113,6 +117,12 @@
                         <goals>
                             <goal>report</goal>
                         </goals>
+                        <configuration>
+                            <formats>
+                                <format>XML</format>
+                                <format>HTML</format>
+                            </formats>
+                        </configuration>
                     </execution>
                 </executions>
             </plugin>
