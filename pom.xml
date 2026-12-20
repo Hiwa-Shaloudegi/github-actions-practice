@@ -9,7 +9,7 @@
     </parent>
     <groupId>dev.hiwa</groupId>
     <artifactId>task-api</artifactId>
-    <version>0.1.0</version>
+    <version>0.1.1-SNAPSHOT</version>
     <name>task-api</name>
     <description>task-api</description>
     <url/>
